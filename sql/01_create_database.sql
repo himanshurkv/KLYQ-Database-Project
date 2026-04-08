@@ -1,0 +1,2 @@
+CREATE DATABASE klyq_event_management;
+USE klyq_event_management;
